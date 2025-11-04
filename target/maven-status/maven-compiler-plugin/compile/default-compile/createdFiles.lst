@@ -1,0 +1,8 @@
+com\example\ReadFormServlet.class
+com\example\RedirectServlet.class
+com\example\WelcomeServlet.class
+com\example\HelloWorldServlet.class
+com\example\ForwardServlet.class
+com\example\ResponseHeaderServlet.class
+com\example\DynamicContentServlet.class
+com\example\FormHandlerServlet.class
